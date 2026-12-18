@@ -1,4 +1,4 @@
-<a href="THEMES.md"><img src="assets/hero.png?v=19f7a699" width="100%" alt="devis99: one guy, a few AI agents, too many ideas. Omarchy themes, newest first" /></a>
+<a href="THEMES.md"><img src="assets/hero.gif?v=3dd2e141" width="100%" alt="devis99: one guy, a few AI agents, too many ideas. Omarchy themes, newest first" /></a>
 
 <p align="center">
 <a href="https://github.com/Devis99/omarchy-ocean-endormi-theme"><img src="assets/plate-ocean-endormi.png?v=e931877c" width="49%" alt="Ocean Endormi Omarchy theme, after a grand old aquarium, asleep for the night" /></a>
