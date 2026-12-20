@@ -1,5 +1,7 @@
 <a href="THEMES.md"><img src="assets/hero.gif?v=dfbbf822" width="100%" alt="devis99: one guy, a few AI agents, too many ideas. Omarchy themes, newest first" /></a>
 
+<p align="center"><a href="THEMES.md">all themes →</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/devis99">ko-fi ↗</a></p>
+
 <p align="center">
 <a href="https://github.com/Devis99/omarchy-slough-house-theme"><img src="assets/plate-slough-house.png?v=5f4dc409" width="49%" alt="Slough House Omarchy theme, after Slow Horses, printed like a worn spy paperback" /></a>
 <a href="https://github.com/Devis99/omarchy-night-garden-theme"><img src="assets/plate-night-garden.png?v=c5928c52" width="49%" alt="Night Garden Omarchy theme, after a Persian courtyard garden at night" /></a>
