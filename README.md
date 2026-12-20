@@ -16,5 +16,3 @@
 <a href="https://github.com/Devis99/omarchy-one-more-moon-theme"><img src="assets/plate-one-more-moon.png?v=3bb6a5f9" width="49%" alt="One More Moon Omarchy theme, after Werwulf, tinted like an old silent film" /></a>
 <a href="https://github.com/Devis99/omarchy-broke-and-quiet-theme"><img src="assets/plate-broke-and-quiet.png?v=4806d447" width="49%" alt="Broke and Quiet Omarchy theme, after a hijacked TV broadcast" /></a>
 </p>
-
-<p align="center"><a href="THEMES.md">all themes →</a></p>
