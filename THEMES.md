@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Devis99/omarchy-discovery-one-theme"><img src="assets/plate-discovery-one.png?v=e53afc4b" width="49%" alt="Discovery One Omarchy theme, after 2001: A Space Odyssey" /></a>
+<a href="https://github.com/Devis99/omarchy-discovery-one-theme"><img src="assets/plate-discovery-one.png?v=0ab0fe1a" width="49%" alt="Discovery One Omarchy theme, after 2001: A Space Odyssey" /></a>
 <a href="https://github.com/Devis99/omarchy-surveillance-capitalism-theme"><img src="assets/plate-surveillance-capitalism.png?v=dbd2114e" width="49%" alt="Surveillance Capitalism Omarchy theme, after Person of Interest and Zuboff's The Age of Surveillance Capitalism" /></a>
 </p>
 
